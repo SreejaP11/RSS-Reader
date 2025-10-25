@@ -1,0 +1,41 @@
+.category-info {
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.category-info-content {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.category-info-content p {
+  margin: 5px 0;
+}
+
+.category-info-content strong {
+  color: #666;
+  margin-right: 5px;
+}
+
+/* Category dropdown styles */
+.collapse {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+  cursor: pointer;
+  background-image: url('images/arrow-right.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.2s ease;
+}
+
+.collapse.opened {
+  transform: rotate(90deg);
+}
+
+.collapse.closed {
+  transform: rotate(0deg);
+} 

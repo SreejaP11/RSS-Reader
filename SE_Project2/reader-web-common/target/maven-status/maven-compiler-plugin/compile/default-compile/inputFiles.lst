@@ -1,0 +1,13 @@
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/rest/util/JsonUtil.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/rest/exception/ServerException.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/rest/resource/GenericExceptionMapper.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/rest/util/ValidationUtil.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/rest/exception/ForbiddenClientException.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/util/filter/SecurityFilter.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/security/AnonymousPrincipal.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/security/IPrincipal.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/rest/exception/ClientException.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/security/UserPrincipal.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/util/filter/TokenBasedSecurityFilter.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/util/filter/HeaderBasedSecurityFilter.java
+/home/palle/Desktop/SE/project-1-team-10/reader-web-common/src/main/java/com/sismics/util/filter/RequestContextFilter.java
