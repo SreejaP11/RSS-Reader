@@ -10,7 +10,7 @@ from git import Repo  # For local repository management
 # Function to get issues from SonarQube
 def get_issues():
     SONAR_HOST_URL = "http://localhost:9000"
-    SONAR_TOKEN = "91e5b30a20520bd1718d7bec80293cc3f1771dc2"
+    SONAR_TOKEN = os.getenv("SONAR_TOKEN")
     PROJECT_KEY = "some"  # Replace with your SonarQube project key
 
     api_url = f"{SONAR_HOST_URL}/api/issues/search"
@@ -173,10 +173,9 @@ def create_pull_request(repo_path, github_token, repo_owner, repo_name, pr_title
 
 
 # Main execution
-repo_url = "https://.."
+repo_url = "https://github.com/SE-course-serc/project-1-team-10.git"
 github_token = os.getenv("GITHUB_TOKEN")  # Set this in your environment for security
-# github_token = ""
-repo_owner = "aaa"
+repo_owner = "SE-course-serc"
 repo_name = repo_url.rstrip('/').split('/')[-1].replace('.git', '')
 pr_title = "Refactor code based on LLM suggestions"
 clone_dir = "cloned_repos"
